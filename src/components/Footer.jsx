@@ -20,8 +20,6 @@ export default function Footer() {
           <div className="flex flex-wrap justify-center md:justify-end gap-4 text-muted">
             <a href="#services" className="hover:text-primary transition">Services</a>
             <span>·</span>
-            <a href="#portfolio" className="hover:text-primary transition">Portfolio</a>
-            <span>·</span>
             <a href="#pricing" className="hover:text-primary transition">Pricing</a>
             <span>·</span>
             <a href="#contact" className="hover:text-primary transition">Contact</a>
