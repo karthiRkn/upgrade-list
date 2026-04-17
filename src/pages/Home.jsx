@@ -113,7 +113,7 @@ export default function Home() {
         title="Upgrade — Professional UI/UX Design & Web Development Services in Bangalore"
         description="Transform your digital presence with expert UI/UX design, web development, logo design, and brand identity services. Based in Bangalore, serving clients worldwide. Get a free quote today!"
         keywords="UI/UX design Bangalore, web design services, logo design, brand identity, mobile app design, website development, graphic design, poster design, Figma design, responsive web design, freelance designer India"
-        url="https://upgrade-design.vercel.app/"
+        url="https://upgrade-three.vercel.app/"
       />
       <Hero
         title="We Build Digital That Grows."

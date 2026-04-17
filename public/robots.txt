@@ -7,7 +7,7 @@ Disallow: /admin/
 Disallow: /private/
 
 # Sitemap location
-Sitemap: https://upgrade-design.vercel.app/sitemap.xml
+Sitemap: https://upgrade-three.vercel.app/sitemap.xml
 
 # Crawl-delay (optional, helps prevent server overload)
 Crawl-delay: 1

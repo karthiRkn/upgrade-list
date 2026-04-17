@@ -5,7 +5,7 @@ export default function SEO({
   description = 'Transform your digital presence with expert UI/UX design, web development, logo design, and brand identity services. Based in Bangalore, serving clients worldwide.',
   keywords = 'UI/UX design, web design, logo design, brand identity, mobile app design, website development, graphic design',
   ogImage = '/og-image.jpg',
-  url = 'https://upgrade-design.vercel.app/'
+  url = 'https://upgrade-three.vercel.app/'
 }) {
   useEffect(() => {
     // Update title
