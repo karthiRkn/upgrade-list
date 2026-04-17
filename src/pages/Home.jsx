@@ -110,9 +110,9 @@ export default function Home() {
   return (
     <div className="bg-background">
       <SEO 
-        title="Upgrade — Professional UI/UX Design & Web Development Services in Bangalore"
-        description="Transform your digital presence with expert UI/UX design, web development, logo design, and brand identity services. Based in Bangalore, serving clients worldwide. Get a free quote today!"
-        keywords="UI/UX design Bangalore, web design services, logo design, brand identity, mobile app design, website development, graphic design, poster design, Figma design, responsive web design, freelance designer India"
+        title="Upgrade Groups — Professional UI/UX Design & Web Development Services in Bangalore"
+        description="Upgrade Groups - Transform your digital presence with expert UI/UX design, web development, logo design, and brand identity services. Based in Bangalore, serving clients worldwide. Get a free quote today!"
+        keywords="Upgrade Groups, UI/UX design Bangalore, web design services, logo design, brand identity, mobile app design, website development, graphic design, poster design, Figma design, responsive web design, freelance designer India"
         url="https://upgrade-three.vercel.app/"
       />
       <Hero

@@ -15,7 +15,7 @@ export default function Navbar() {
             <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
               <span className="text-white font-bold text-xl">↗</span>
             </div>
-            <span className="text-2xl font-bold text-text font-heading">Upgrade</span>
+            <span className="text-2xl font-bold text-text font-heading">Upgrade Groups</span>
           </Link>
 
           {/* Desktop Menu */}

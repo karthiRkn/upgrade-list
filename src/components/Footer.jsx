@@ -7,12 +7,12 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8 text-center md:text-left">
           {/* Left */}
           <div className="text-muted">
-            © 2025 Upgrade. All rights reserved.
+            © 2025 Upgrade Groups. All rights reserved.
           </div>
 
           {/* Center */}
           <div className="text-center">
-            <p className="text-text font-semibold font-heading">Upgrade</p>
+            <p className="text-text font-semibold font-heading">Upgrade Groups</p>
             <p className="text-muted text-sm">Professional Design & Development</p>
           </div>
 
